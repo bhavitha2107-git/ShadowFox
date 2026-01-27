@@ -38,4 +38,4 @@ Each topic is implemented in a separate Python file with multiple small programs
 ## How to Run
 1. Clone the repository or download the files
 2. Open the folder in VS Code
-3. Run any `.py` file using:
+3. Run any `.py` file as python filename.py in terminal
