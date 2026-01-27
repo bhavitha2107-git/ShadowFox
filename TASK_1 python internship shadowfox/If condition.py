@@ -7,6 +7,7 @@
 #   If BMI is between 25 and 29, print "Overweight" 
 #   If BMI is between 18.5 and 25, print "Normal" 
 #   If BMI is less than 18.5, print "Underweight" 
+
 #   Example: 
 #   Enter height in meters: 1.75 
 #   Enter weight in kilograms: 70 
@@ -35,6 +36,7 @@ else:
 #    UAE = ["Dubai", "Abu Dhabi", "Sharjah", "Ajman"] 
 #    India = ["Mumbai", "Bangalore", "Chennai", "Delhi"] 
 #    Ask the user to enter a city name and print the corresponding country.
+
 #    Example: 
 #    Enter a city name: "Abu Dhabi" 
 #    Output: "Abu Dhabi is in UAE" 
@@ -67,6 +69,7 @@ else:
 #    Enter the first city: "Mumbai" 
 #    Enter the second city: "Chennai" 
 #    Output: "Both cities are in India" 
+
 #    Example: 
 #    Enter the first city: "Sydney" 
 #    Enter the second city: "Dubai" 
@@ -96,8 +99,9 @@ def find_country(city):
 country1 = find_country(city1)
 country2 = find_country(city2)
 
-# Compare countries
+
 if country1 and country2 and country1 == country2:
     print(f"Both cities are in {country1}")
 else:
     print("They don't belong to the same country")
+
